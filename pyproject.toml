@@ -1,0 +1,24 @@
+[project]
+name = "omarchy-computer-use"
+version = "0.1.0"
+description = "Visible, stoppable desktop control for AI agents on Hyprland, as a local MCP server"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["mcp>=1.28,<2", "pillow>=11,<13"]
+
+[project.scripts]
+computer-use = "computer_use.computer:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["computer_use"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

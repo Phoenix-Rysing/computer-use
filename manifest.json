@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.phoenix-rysing.computer-use",
+  "name": "Computer Use",
+  "version": "0.1.0",
+  "author": "Phoenix-Rysing",
+  "license": "MIT",
+  "description": "Visible, stoppable desktop control for Claude Code and Codex on Hyprland: a local MCP server plus a bar switch to allow or stop it and pick Eco or Full screenshots.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "activation": "on-demand",
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Computer Use",
+    "description": "Left-click: allow or stop agent desktop control. Right-click: Eco (small screenshots) or Full mode.",
+    "category": "AI",
+    "aliases": [
+      "computer-use",
+      "desktop-control"
+    ],
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
